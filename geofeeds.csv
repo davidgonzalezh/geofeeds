@@ -1,0 +1,26 @@
+# GeoFeeds for ISPs in Colombia
+# Format: <IP Prefix>,<ISO 3166-1 alpha-2 Country Code>,<ISO 3166-2 Region Code>,<City>,<Postal Code>
+# Reference: RFC 8805 - https://www.rfc-editor.org/rfc/rfc8805
+#
+# Country: CO (Colombia)
+# Regions:
+#   CO-DC  - Bogotá D.C.
+#   CO-ANT - Antioquia
+#   CO-VAC - Valle del Cauca
+#   CO-ATL - Atlántico
+#   CO-BOL - Bolívar
+#   CO-SAN - Santander
+#   CO-CUN - Cundinamarca
+#   CO-MET - Meta
+#   CO-RIS - Risaralda
+#   CO-CAL - Caldas
+#   CO-NSA - Norte de Santander
+#   CO-HUI - Huila
+#   CO-TOL - Tolima
+#   CO-NAR - Nariño
+#   CO-COR - Córdoba
+#   CO-BOY - Boyacá
+#   CO-QUI - Quindío
+#   CO-CES - Cesar
+#   CO-MAG - Magdalena
+#   CO-CAU - Cauca
