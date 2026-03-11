@@ -1,0 +1,10 @@
+# LAMBDA Strategies Geofeed
+# Organization: LAMBDA Strategies
+# Contact: info@lambdastrategies.com
+# Last-Updated: 2026-03-11
+# Format: RFC 8805
+# Website: lambdastrategies.com
+# This file provides approximate geolocation data for IP prefixes owned and operated by CamiloSoporte.
+#ip_prefix,alpha2code,region,city,postal_code
+45.229.192.0/23,CO,CO-CAL,Neira,
+206.0.128.0/22,CO,CO-CAL,Neira,
